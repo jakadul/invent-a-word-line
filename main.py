@@ -8,7 +8,7 @@ SystemExit with a plain reason when the line breaks the length gate.
 from os import environ, makedirs
 from os.path import join as joinpath
 
-COINAGE_LINE = "pausegilt: the small guilt of resting while the work is unfinished."
+COINAGE_LINE = "halfwake: awake enough to worry, too tired to fix anything."
 CEILING = 140
 
 
